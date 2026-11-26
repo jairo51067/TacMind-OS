@@ -1,0 +1,12 @@
+flujo para agregar contenido
+
+** Cómo funciona este flujo de principio a fin
+- El usuario reúne su material: Copia el texto de su PDF, DOCX, TXT o apunte y decide el título que le quiere poner.
+
+- Usa el Prompt Maestro (fijo): Le entrega al LLM el título, el texto en bruto y una instrucción fija para que devuelva únicamente un bloque .md con el formato exacto de TacMind OS y asignado por defecto a 06. Temas Propios.
+
+- Guarda el .md y lo sube a la app: Guarda la respuesta como mi-tema.md (con el nombre que prefiera) y lo importa con el botón +.md (o lo agrega a kb-manifest.json si está en su carpeta de servidor).
+
+- La app lo clasifica solo: parseMarkdownDocument lee moduloLabel: "06. Temas Propios", crea o añade el tema bajo 06. Temas Propios, extrae las palabras de ## Glosario al diccionario y las enlaza dentro del texto.
+
+

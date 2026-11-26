@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="TacMind OS: Plataforma de conocimiento conductual, negociación táctica, HUMINT y diccionario interactivo." />
+  <meta name="theme-color" id="metaThemeColor" content="#080d18" />
+  <title>TacMind OS — Inteligencia Conductual & Comunicación</title>
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/app.css" />
+  <script>
+    (function() {
+      const saved = localStorage.getItem('tacmind_theme_mode') || 'auto';
+      const hour = new Date().getHours();
+      const theme = saved === 'auto' ? ((hour >= 6 && hour < 19) ? 'light' : 'dark') : saved;
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-logo" aria-hidden="true">TM</div>
+      <div class="brand-text-wrap">
+        <h1 class="brand-title">TacMind <span>OS</span></h1>
+        <p id="repoStatsSub" class="brand-sub">Arquitectura Modular • .md + Diccionario</p>
+      </div>
+    </div>
+
+    <div class="search-wrap">
+      <svg class="search-icon" aria-hidden="true" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/>
+      </svg>
+      <input id="globalSearch" class="search-input" type="search"
+        aria-label="Buscar técnica, término del diccionario o autor"
+        placeholder="Buscar técnica, término o autor..." />
+    </div>
+
+    <div class="actions-group">
+      <button id="dictViewBtn" class="btn-secondary" aria-label="Abrir diccionario de términos">
+        <span aria-hidden="true">📕</span>
+        <span class="mobile-btn-label">Diccionario</span>
+      </button>
+
+      <label class="btn-secondary" title="Importar archivos .md" style="cursor:pointer;">
+        <span aria-hidden="true">📥</span>
+        <span class="mobile-btn-label">+.md</span>
+        <input type="file" id="mdFileInput" accept=".md,.markdown" multiple hidden />
+      </label>
+
+      <button id="exportBackupBtn" class="btn-secondary desktop-only" title="Exportar respaldo JSON de tus temas y términos">
+        <span aria-hidden="true">💾</span>
+        <span>Backup</span>
+      </button>
+
+      <button id="themeToggleBtn" class="btn-secondary" aria-label="Cambiar tema">
+        <span id="themeIcon" aria-hidden="true">🕒</span>
+        <span id="themeLabel" class="mobile-btn-label">Auto</span>
+      </button>
+
+      <button id="openModalBtn" class="btn-primary" aria-label="Crear nuevo tema o caso">
+        <span aria-hidden="true">+</span>
+        <span class="mobile-btn-label">Nuevo</span>
+      </button>
+    </div>
+  </header>
+
+  <div id="appWrapper" class="workspace">
+    <aside class="sidebar-left" aria-label="Explorador de módulos">
+      <div class="panel-header">
+        <span>Módulos (.md)</span>
+        <span id="docCountBadge" class="badge-mod">0</span>
+      </div>
+      <div id="moduleTreeContainer" class="tree-scroll"></div>
+    </aside>
+
+    <main class="main-column">
+      <div class="scenario-bar" role="region" aria-label="Filtro por situación">
+        <label for="scenarioSelect" class="scenario-label">Situación:</label>
+        <select id="scenarioSelect" class="scenario-select" aria-label="Filtrar por situación">
+          <option value="all">Todas las situaciones</option>
+          <option value="provocacion">🔥 Provocación</option>
+          <option value="elicitacion">🛡️ Elicitación</option>
+          <option value="miedo">🧊 Crisis / Miedo</option>
+          <option value="persuasion">🎯 Inception</option>
+        </select>
+
+        <div class="scenario-pills">
+          <button data-scenario="all" class="pill active">Todos</button>
+          <button data-scenario="provocacion" class="pill">🔥 Provocación</button>
+          <button data-scenario="elicitacion" class="pill">🛡️ Elicitación</button>
+          <button data-scenario="miedo" class="pill">🧊 Crisis / Miedo</button>
+          <button data-scenario="persuasion" class="pill">🎯 Inception</button>
+        </div>
+      </div>
+
+      <div id="mainContentArea" class="content-scroll"></div>
+
+      <nav class="mobile-nav" aria-label="Navegación móvil">
+        <button data-tab="modulos" id="tabModulos" class="mobile-nav-btn"><span>📂</span><span>Módulos</span></button>
+        <button data-tab="lector" id="tabLector" class="mobile-nav-btn active"><span>📖</span><span>Protocolo</span></button>
+        <button data-tab="diccionario" id="tabDiccionario" class="mobile-nav-btn"><span>📕</span><span>Glosario</span></button>
+        <button data-tab="casos" id="tabCasos" class="mobile-nav-btn"><span>⚡</span><span>Casos</span></button>
+      </nav>
+    </main>
+
+    <aside class="sidebar-right" aria-label="Protocolo de bolsillo">
+      <div class="panel-header" style="padding: 0 0 10px 0;">
+        <span style="color: var(--accent-primary);">⚡ Protocolo de Bolsillo</span>
+        <span id="pocketIdBadge" class="badge-mod">meta-001</span>
+      </div>
+      <div id="pocketProtocolSteps" class="stack-sm"></div>
+      <div>
+        <div class="section-heading">Términos Clave</div>
+        <div id="pocketGlossaryTerms" class="stack-sm"></div>
+      </div>
+      <div>
+        <div class="section-heading">Autores & Fuentes</div>
+        <div id="pocketSources" class="sources-box"></div>
+      </div>
+    </aside>
+  </div>
+
+  <div id="termToast" class="term-toast" role="status">
+    <div class="toast-header">
+      <strong id="toastTermTitle"></strong>
+      <button id="closeToastBtn" aria-label="Cerrar">✕</button>
+    </div>
+    <p id="toastTermDef"></p>
+  </div>
+
+  <div id="caseModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalHeading">
+    <div class="modal-card">
+      <div class="panel-header" style="padding: 14px 16px;">
+        <span id="modalHeading" class="modal-title">Crear Tema / Caso Práctico (.md)</span>
+        <button id="closeModalBtn" aria-label="Cerrar">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="grid-2">
+          <div>
+            <label for="caseTitle" class="form-label">Título</label>
+            <input id="caseTitle" class="form-control" type="text" placeholder="Ej. Manejo de objeciones técnicas" />
+          </div>
+          <div>
+            <label for="caseCategory" class="form-label">Módulo destino</label>
+            <input id="caseCategory" class="form-control" list="moduleSuggestions" value="05. Casos Prácticos y Escenarios" />
+            <datalist id="moduleSuggestions">
+              <option value="01. Metacognición y Autorregulación"></option>
+              <option value="02. Observación e Ingeniería Social"></option>
+              <option value="03. Persuasión, Rapport y Negociación"></option>
+              <option value="04. HUMINT y Contrainteligencia"></option>
+              <option value="05. Casos Prácticos y Escenarios"></option>
+            </datalist>
+          </div>
+        </div>
+        <div>
+          <label for="caseProblem" class="form-label">Fundamento / Planteamiento</label>
+          <textarea id="caseProblem" class="form-control" rows="2"></textarea>
+        </div>
+        <div>
+          <label for="caseSteps" class="form-label">Pasos del Protocolo (uno por línea)</label>
+          <textarea id="caseSteps" class="form-control" rows="3" placeholder="1. Latencia deliberada...&#10;2. Etiquetado emocional..."></textarea>
+        </div>
+        <div class="grid-2">
+          <div>
+            <label for="caseNewTerm" class="form-label">Término para el Diccionario</label>
+            <input id="caseNewTerm" class="form-control" type="text" placeholder="Ej. Anclaje Cognitivo" />
+          </div>
+          <div>
+            <label for="caseNewTermDef" class="form-label">Definición</label>
+            <input id="caseNewTermDef" class="form-control" type="text" placeholder="Definición clara y breve..." />
+          </div>
+        </div>
+        <div class="grid-2">
+          <div>
+            <label for="caseFail" class="form-label" style="color:var(--danger-text);">❌ Respuesta Impulsiva</label>
+            <textarea id="caseFail" class="form-control" rows="2"></textarea>
+          </div>
+          <div>
+            <label for="caseSuccess" class="form-label" style="color:var(--accent-primary);">✅ Ejecución con Protocolo</label>
+            <textarea id="caseSuccess" class="form-control" rows="2"></textarea>
+          </div>
+        </div>
+        <div>
+          <div class="preview-header">
+            <span class="form-label" style="margin:0;">Vista previa .md</span>
+            <button id="downloadMdBtn" class="link-accent">⬇ Descargar .md</button>
+          </div>
+          <pre id="generatedMdPreview" class="md-preview"></pre>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button id="cancelModalBtn" class="btn-secondary">Cancelar</button>
+        <button id="saveCaseBtn" class="btn-primary">Guardar en App</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "TacMind OS",
+  "version": "1.0.0",
+  "modules": [
+    "01-metacognicion",
+    "02-observacion-conductual",
+    "03-persuasion-negociacion",
+    "04-humint-contrainteligencia",
+    "05-casos-practicos",
+    "06-temas-propios"
+  ],
+  "files": [ 
+    "mis-nuevos-temas/claves-de-atraccion-y-desarrollo-personal.md",
+    "reglas-de-vida-para-exito-y-calma.md",
+    "la-ciencia-de-las-ventas-Napoleon-Hill.md"
+  ]
+}
