@@ -96,24 +96,32 @@ Entre ambos niveles existen **dos flujos de información críticos**:
 Este protocolo entrena la latencia deliberada para mantener activo el Nivel Meta durante conversaciones difíciles, negociaciones o intentos de elicitación.
 
 ### Paso 1: Inserción de Latencia (La Pausa de 2 a 3 Segundos)
+
 Antes de responder a cualquier afirmación cargada, pregunta inesperada o provocación:
+
 * Detén el impulso motor de hablar.
 * Mantén contacto visual neutral o un leve asentimiento de procesamiento.
 * **Propósito:** Dar tiempo fisiológico para que la señal suba del Nivel Objeto al Nivel Meta antes de que la amígdala secuestre la respuesta.
 
 ### Paso 2: Escaneo de Monitoreo Interno (3 preguntas en 1 segundo)
+
 El Nivel Meta audita tres variables:
+
 1. **Estado afectivo:** *"¿Qué emoción acaba de activarse en mí? (¿Enojo, vanidad, miedo, prisa?)"*
 2. **Disparador externo:** *"¿Qué hizo o dijo exactamente el otro para activar esa emoción?"*
 3. **Alineación de meta:** *"Si respondo lo primero que se me ocurre, ¿me acerco o me alejo de mi objetivo real?"*
 
 ### Paso 3: Calibración de Certeza (Separar Dato vs. Suposición)
+
 Clasifica mentalmente la información disponible en dos columnas:
+
 * **Lo que sé con evidencia directa:** Lo que se dijo literalmente o está verificado.
 * **Lo que estoy suponiendo:** Las intenciones, motivaciones o conclusiones que mi mente está rellenando.
 
 ### Paso 4: Emisión de la Orden de Control
+
 El Nivel Meta dicta la instrucción conductual precisa al Nivel Objeto:
+
 * **Si detecta ego/vanidad activa:** Ordenar **Silencio Estratégico** o respuesta neutra (Anti-elicitación).
 * **Si detecta miedo/defensiva en el otro:** Ordenar **Etiquetado Emocional** (*Fear-Down*).
 * **Si detecta falta de información:** Ordenar **Pregunta Calibrada Abierta** (*¿Cómo...? / ¿Qué...?*).
@@ -123,6 +131,7 @@ El Nivel Meta dicta la instrucción conductual precisa al Nivel Objeto:
 ## 4. Casos de Estudio Aplicados (Para Consulta en App)
 
 ### Caso 1: La Provocación Técnica en una Reunión (Fallo vs. Ejecución Metacognitiva)
+
 * **Contexto:** Un colega o competidor dice en presencia de terceros: *"Bueno, todos sabemos que la arquitectura que diseñó tu equipo tiene cuellos de botella graves en producción y no escala"*.
 * **Respuesta sin Nivel Meta (Piloto Automático):** Sientes el golpe en el ego (Variable Persona). Respondes de inmediato y a la defensiva: *"Eso es falso, nosotros implementamos caché distribuido en Redis y balanceo en tres nodos, el problema fue la base de datos que administra tu área"*. -> **Resultado:** Revelaste arquitectura interna (fallo de seguridad/elicitación), escalaste el conflicto y perdiste autoridad emocional.
 * **Respuesta con Ciclo O-M-C-A:**
@@ -132,6 +141,7 @@ El Nivel Meta dicta la instrucción conductual precisa al Nivel Objeto:
   4. **Acción:** *"Parece que has estado analizando el rendimiento del sistema (etiquetado). ¿Qué métricas específicas de latencia estás observando para llegar a esa conclusión? (pregunta calibrada)"*.
 
 ### Caso 2: El Halago Estratégico en un Entorno Informal
+
 * **Contexto:** En un evento, un desconocido te dice: *"Me hablaron maravillas de cómo lideras la transición tecnológica en tu empresa; se nota que eres el único que realmente entiende hacia dónde va el negocio este año"*.
 * **Monitoreo Metacognitivo:** Detectar la **Experiencia Metacognitiva** de satisfacción/orgullo súbito. Identificar el riesgo: el halago busca bajar la guardia para iniciar extracción de información (elicitación).
 * **Control y Acción:** Agradecer brevemente sin expandir, reducir el protagonismo propio y redirigir la conversación hacia el interlocutor: *"Es un trabajo en equipo, hay mucha gente buena detrás. Y tú, ¿en qué proyectos estás enfocando tu energía este semestre?"*.
