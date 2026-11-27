@@ -66,3 +66,35 @@
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
   --shadow-lg: 0 12px 30px -5px rgba(0, 0, 0, 0.6);
 }
+
+/* Tema sepia: descanso visual para lecturas largas */
+[data-theme="sepia"] {
+  --bg-app: #f4ecdb;
+  --bg-surface: #fbf5e8;
+  --bg-surface-alt: #f1e7d2;
+  --bg-elevated: #e6d9bd;
+  --border-subtle: #ddcfb1;
+  --border-strong: #b9a681;
+  --text-primary: #2b2216;
+  --text-secondary: #43372a;
+  --text-muted: #6b5b46;
+  --accent-primary: #046c4e;
+  --accent-primary-hover: #05533d;
+  --accent-soft-bg: #e4ecd6;
+  --accent-soft-border: #a9bf8f;
+  --accent-soft-text: #1f4f33;
+  --info-bg: #e9e6d8;
+  --info-border: #b5ae92;
+  --info-text: #3f4a63;
+  --danger-bg: #f6e0d6;
+  --danger-border: #dba18d;
+  --danger-text: #8a2a1b;
+  --warn-bg: #f5e8c4;
+  --warn-border: #d6b85e;
+  --warn-text: #7a4d0b;
+  --shadow-sm: 0 1px 2px rgba(60, 45, 20, 0.08);
+  --shadow-lg: 0 12px 30px -5px rgba(60, 45, 20, 0.25);
+}
+
+:root { --on-accent: #ffffff; }
+[data-theme="dark"] { --on-accent: #04130d; }

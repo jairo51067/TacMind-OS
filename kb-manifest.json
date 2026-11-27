@@ -1,17 +1,20 @@
 {
   "name": "TacMind OS",
-  "version": "1.0.0",
-  "modules": [
-    "01-metacognicion",
-    "02-observacion-conductual",
-    "03-persuasion-negociacion",
-    "04-humint-contrainteligencia",
-    "05-casos-practicos",
-    "06-temas-propios"
-  ],
-  "files": [ 
-    "mis-nuevos-temas/claves-de-atraccion-y-desarrollo-personal.md",
-    "reglas-de-vida-para-exito-y-calma.md",
-    "la-ciencia-de-las-ventas-Napoleon-Hill.md"
+  "version": "2.0.0",
+  "files": [
+    "content/01-metacognicion/01-arquitectura-metacognitiva.md",
+    "content/01-metacognicion/02-autorregulacion-cognitiva-zimmerman-sesgos.md",
+    "content/02-observacion-conductual/01-observacion-conductual-no-verbal-navarro.md",
+    "content/02-observacion-conductual/02-ingenieria-social-pretexto-y-manipulacion-mitnick-hadnagy.md",
+    "content/03-persuasion-negociacion/01-principios-persuasion-y-defensa-cialdini.md",
+    "content/03-persuasion-negociacion/02-negociacion-tactica-etiquetado-y-preguntas-calibradas-voss.md",
+    "content/03-persuasion-negociacion/03-inception-conversacional-y-confianza-dreeke.md",
+    "content/04-humint-contrainteligencia/01-manual-fm-2-22-3-fear-down-e-iluminacion-amenaza.md",
+    "content/04-humint-contrainteligencia/02-anti-elicitacion-y-contrainteligencia-warmka.md",
+    "content/05-casos-practicos/00-plantilla-estudio-de-caso.md",
+    "content/05-casos-practicos/01-banco-casos-integradores-multitecnica.md",
+    "content/06-temas-propios/claves-de-atraccion-y-desarrollo-personal.md",
+    "content/06-temas-propios/la-ciencia-de-las-ventas-Napoleon-Hill.md",
+    "content/06-temas-propios/reglas-de-vida-para-exito-y-calma.md"
   ]
 }

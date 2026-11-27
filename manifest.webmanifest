@@ -1,27 +1,19 @@
 {
   "name": "TacMind OS — Inteligencia Conductual & Comunicación",
-  "short_name": "TacMind OS",
-  "description": "Plataforma modular y escalable de metacognición, observación conductual, negociación táctica, HUMINT y diccionario de términos.",
+  "short_name": "TacMind",
+  "description": "Biblioteca personal de comunicación, conducta y negociación con glosario interactivo.",
+  "id": "./index.html",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
-  "orientation": "portrait-primary",
+  "orientation": "any",
   "background_color": "#080d18",
   "theme_color": "#080d18",
   "lang": "es",
   "categories": ["education", "productivity", "reference"],
   "icons": [
-  {
-    "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%23080d18'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%2310b981' font-family='sans-serif' font-size='78' font-weight='700'%3ETM%3C/text%3E%3C/svg%3E",
-    "sizes": "192x192",
-    "type": "image/svg+xml",
-    "purpose": "any"
-  },
-  {
-    "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%23080d18'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' fill='%2310b981' font-family='sans-serif' font-size='208' font-weight='700'%3ETM%3C/text%3E%3C/svg%3E",
-    "sizes": "512x512",
-    "type": "image/svg+xml",
-    "purpose": "any maskable"
-  }
-]
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
 }

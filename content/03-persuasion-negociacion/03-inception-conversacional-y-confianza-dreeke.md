@@ -1,3 +1,4 @@
+---
 id: "pers-003"
 titulo: "Inception Conversacional, Suspensión del Ego y El Código de la Confianza (Robin Dreeke)"
 modulo: "03-persuasion-rapport-y-negociacion"

@@ -1,45 +1,31 @@
+---
 id: "pers-002"
 titulo: "Negociación Táctica, Etiquetado Emocional y Preguntas Calibradas (Chris Voss)"
 modulo: "03-persuasion-rapport-y-negociacion"
 orden_estudio: 6
 autores:
-
-* "Chris Voss"
-  fuentes_primarias:
-
-* "Voss, C., & Raz, T. (2016). Never Split the Difference: Negotiating As If Your Life Depended On It. Harper Business."
-  etiquetas:
-
-* "negociacion-tactica"
-
-* "etiquetado-emocional"
-
-* "empatia-tactica"
-
-* "preguntas-calibradas"
-
-* "chris-voss"
-  nivel_complejidad: "Intermedio / Profundo"
-  situaciones_disparadoras:
-
-* "Interlocutor alterado, a la defensiva, desconfiado o bloqueado emocionalmente"
-
-* "Necesidad de decir 'no' o rechazar una exigencia sin romper la relación"
-
-* "Conversación estancada donde la lógica y los argumentos racionales no funcionan"
-
-* "Reunión difícil donde debes anticipar críticas o objeciones antes de que el otro las lance"
-  protocolo_resumen:
-
-* "1. Escucha Activa y Voz de DJ Nocturno: Bajar el ritmo y el tono para calmar el sistema nervioso del otro."
-
-* "2. Mirroring (Espejo): Repetir las últimas 1 a 3 palabras clave con tono inquisitivo + silencio de 4 segundos."
-
-* "3. Etiquetado Emocional (Labeling): Verbalizar la emoción del otro ('Parece que...', 'Da la impresión de que...')."
-
-* "4. Auditoría de Acusaciones: Listar de entrada lo peor que el otro puede pensar de ti para desactivarlo."
-
-* "5. Preguntas Calibradas (¿Cómo? / ¿Qué?): Transferir la carga de resolver el problema al interlocutor."
+  - "Chris Voss"
+fuentes_primarias:
+  - "Voss, C., & Raz, T. (2016). Never Split the Difference: Negotiating As If Your Life Depended On It. Harper Business."
+etiquetas:
+  - "negociacion-tactica"
+  - "etiquetado-emocional"
+  - "empatia-tactica"
+  - "preguntas-calibradas"
+  - "chris-voss"
+nivel_complejidad: "Intermedio / Profundo"
+situaciones_disparadoras:
+  - "Interlocutor alterado, a la defensiva, desconfiado o bloqueado emocionalmente"
+  - "Necesidad de decir 'no' o rechazar una exigencia sin romper la relación"
+  - "Conversación estancada donde la lógica y los argumentos racionales no funcionan"
+  - "Reunión difícil donde debes anticipar críticas o objeciones antes de que el otro las lance"
+protocolo_resumen:
+  - "1. Escucha Activa y Voz de DJ Nocturno: Bajar el ritmo y el tono para calmar el sistema nervioso del otro."
+  - "2. Mirroring (Espejo): Repetir las últimas 1 a 3 palabras clave con tono inquisitivo + silencio de 4 segundos."
+  - "3. Etiquetado Emocional (Labeling): Verbalizar la emoción del otro ('Parece que...', 'Da la impresión de que...')."
+  - "4. Auditoría de Acusaciones: Listar de entrada lo peor que el otro puede pensar de ti para desactivarlo."
+  - "5. Preguntas Calibradas (¿Cómo? / ¿Qué?): Transferir la carga de resolver el problema al interlocutor."
+---
 
 # Negociación Táctica, Etiquetado Emocional y Preguntas Calibradas (Chris Voss)
 

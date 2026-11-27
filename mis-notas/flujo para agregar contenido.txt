@@ -8,5 +8,3 @@ flujo para agregar contenido
 - Guarda el .md y lo sube a la app: Guarda la respuesta como mi-tema.md (con el nombre que prefiera) y lo importa con el botón +.md (o lo agrega a kb-manifest.json si está en su carpeta de servidor).
 
 - La app lo clasifica solo: parseMarkdownDocument lee moduloLabel: "06. Temas Propios", crea o añade el tema bajo 06. Temas Propios, extrae las palabras de ## Glosario al diccionario y las enlaza dentro del texto.
-
-

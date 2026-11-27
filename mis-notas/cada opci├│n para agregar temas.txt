@@ -1,0 +1,13 @@
+Cuándo conviene cada opción
+Manifiesto (kb-manifest.json): Ideal para los temas que ya revisaste y quieres que formen parte fija del repositorio o servidor al abrir la app (por ejemplo, content/06-temas-propios/claves-de-atraccion-y-desarrollo-personal.md).
+
+Botón +.md: Te sirve cuando tienes un archivo .md recién generado por el LLM en tu computadora o teléfono y quieres probarlo o leerlo ya en la app sin tener que abrir el editor, moverlo a carpetas ni editar kb-manifest.json en ese instante.
+
+Botón + Nuevo: Te sirve cuando estás en el teléfono o en la PC, tienes una idea rápida o un apunte suelto, y quieres armar el tema al vuelo con el formato de la app, descargarlo como .md o guardarlo en la sesión actual sin pasar primero por otro chat ni crear un archivo desde cero.
+
+¿Qué pasa si decides simplificar la interfaz?
+Si sientes que tantos botones ya no encajan con tu forma de trabajar, puedes mantenerlos tal cual (porque no estorban y dan flexibilidad) o quitar/ocultar uno si nunca lo usas:
+
+Si sueles generar los .md fuera y cargarlo todo por manifiesto, +.md sigue siendo un atajo útil para revisar archivos nuevos antes de meterlos al manifiesto.
+
+Si nunca creas temas desde el formulario modal, + Nuevo es el primero que podrías retirar para dejar la barra más limpia.

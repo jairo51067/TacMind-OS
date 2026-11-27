@@ -15,3 +15,5 @@
 ## Decisiones de Persistencia
 
 - **Repositorio vs. Navegador:** Las importaciones rápidas con `+.md` y `+ Nuevo` viven en `localStorage` del navegador actual para pruebas inmediatas. Para disponibilidad multi-dispositivo permanente tras el despliegue en Vercel, los archivos `.md` validados se alojan en `content/06-temas-propios/` y se declaran en `kb-manifest.json`.
+
+- **Fase 6 — v2.0:** lectura móvil rediseñada, lecciones completas, guardado en la nube vía GitHub, manifiesto automático y modo sin conexión. Sustituye las decisiones de persistencia siguientes: la nube escribe en `content/06-temas-propios/` y el manifiesto ya no se edita a mano.

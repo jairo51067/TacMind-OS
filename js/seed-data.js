@@ -389,7 +389,7 @@ export const DEFAULT_DOCS = [
     casoExito: "Aplicar Deflexión Abierta: 'Circulan muchos rumores en el sector. ¿De dónde escuchaste ese comentario?'."
   },
   {
-    id: "casos-000",
+    id: "caso-000",
     modulo: "05-casos-practicos-y-escenarios",
     moduloLabel: "05. Casos Prácticos y Escenarios",
     file: "00-plantilla-estudio-de-caso.md",
@@ -409,7 +409,7 @@ export const DEFAULT_DOCS = [
     casoExito: "Documentar cada interacción clave en 5 minutos usando la plantilla o importando nuevos archivos .md."
   },
   {
-    id: "casos-001",
+    id: "caso-001",
     modulo: "05-casos-practicos-y-escenarios",
     moduloLabel: "05. Casos Prácticos y Escenarios",
     file: "01-banco-casos-integradores-multitecnica.md",
