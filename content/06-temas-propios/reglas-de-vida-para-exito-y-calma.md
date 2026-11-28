@@ -3,33 +3,34 @@ titulo: "📌 Reglas de vida para éxito y calma"
 modulo: "06-temas-propios"
 moduloLabel: "06. Temas Propios"
 autores: ["Tema Propio"]
-scenarios: ["provocacion", "elicitacion", "miedo", "persuasion"]
+scenarios: ["provocacion", "miedo"]
 ---
 
 # 📌 Reglas de vida para éxito y calma
 
 ## Fundamento Operativo
+Este marco reúne principios prácticos de autosuficiencia, paciencia, desapego y crecimiento personal para sostener la calma y avanzar con solidez. Al reducir la necesidad ansiosa de aprobación o resultados inmediatos, se gana claridad para actuar sin reactividad y construir relaciones y metas desde la estabilidad.
 
-La estabilidad emocional y el avance sostenido dependen de reducir la ansiedad por los resultados inmediatos y fortalecer la autonomía personal. Al cultivar el desapego, la paciencia y la indiferencia frente a la validación externa, se proyecta seguridad real y se eliminan las decisiones impulsivas nacidas de la carencia.
-
-El progreso auténtico exige mantener una visión realista mientras se avanza a un ritmo constante y sin prisa. Aportar valor genuino a los demás, disfrutar de la propia compañía y mantener los pies en la tierra permite construir relaciones más sanas y alcanzar metas ambiciosas con serenidad.
+Combinar constancia sin prisa con realismo mantiene el rumbo en momentos de presión o incertidumbre. Aportar valor genuino y sostener límites internos frente al juicio externo permiten consolidar respeto propio y progreso sostenible a largo plazo.
 
 ## Protocolo de Ejecución Rápida
-
-1. Practica el desapego activo: actúa desde el deseo de aportar y construir, nunca desde la urgencia o la necesidad de aprobación.
-2. Regula tu ritmo de avance: prioriza la constancia y los pasos firmes sobre la prisa, permitiendo que los procesos maduren con paciencia.
-3. Blinda tu criterio propio: filtra las opiniones externas y enfoca tu energía en tus estándares personales para ganar respeto natural.
-4. Cultiva tu autosuficiencia: disfruta de tu tiempo a solas para que tus vínculos nazcan de la elección libre y no de la dependencia.
-5. Mantén el realismo operativo: traza objetivos elevados sin perder el contacto con la realidad cotidiana y tus recursos actuales.
+- 1. **Cultiva autosuficiencia y desapego:** Actúa desde tu propio centro sin depender de validar necesidades urgentes o de que otros llenen vacíos.
+- 2. **Sostén la paciencia activa:** Mantén el ritmo constante y evita forzar tiempos o respuestas cuando un proceso requiere maduración.
+- 3. **Filtra la opinión ajena:** Escucha lo útil sin someter tu criterio ni tu dignidad a críticas o expectativas externas.
+- 4. **Avanza lento con pies en la tierra:** Prioriza pasos firmes, medibles y realistas antes de buscar atajos o metas desconectadas de la realidad.
+- 5. **Aporta con generosidad medida:** Comparte recursos, apoyo o conocimiento sin exigir retorno inmediato ni vaciarte en el intento.
 
 ## Simulación de Campo
-
-- **Fallo:** Ante un proyecto importante o una negociación, muestras desesperación por cerrar el trato rápido, cedes ante la presión de opiniones externas y tomas decisiones precipitadas que debilitan tu posición y generan ansiedad.
-- **Éxito:** Mantienes la calma, aportas valor claro sin rogar por aceptación, avanzas paso a paso con los pies en la tierra y proyectas autosuficiencia, logrando que la contraparte respete tus tiempos y busque cerrar el acuerdo contigo.
+- **Fallo:** Ante un retraso importante o un comentario crítico, reaccionar con ansiedad, perseguir validación constante y acelerar decisiones impulsivas que generan errores y desgaste.
+- **Éxito:** Mantener la compostura, evaluar los hechos con objetividad, responder con serenidad y continuar ejecutando el plan paso a paso sin ceder a la presión del entorno.
 
 ## Glosario
+- **Autosuficiencia emocional:** Capacidad de sostener el propio equilibrio y bienestar sin depender de aprobación o validación externa constante.
+- **Desapego operativo:** Disposición a actuar con compromiso y esfuerzo sin quedar atrapado en la urgencia o el control rígido del resultado.
+- **Paciencia estratégica:** Constancia serena frente a los tiempos reales de maduración de un proceso o vínculo.
+- **Realismo anclado:** Combinación de ambición y sentido práctico que mantiene las decisiones alineadas con los hechos y límites actuales.
 
-**Desapego Estratégico:** Capacidad de actuar y aportar valor sin depender emocionalmente de un resultado inmediato ni de la validación externa.
-**Autosuficiencia Emocional:** Estado de plenitud al estar a solas que elimina la necesidad de buscar compañía por carencia y atrae vínculos genuinos.
-**Paciencia Operativa:** Habilidad de sostener un ritmo pausado y constante, entendiendo que la prisa suele retrasar los resultados sólidos.
-**Realismo con Visión:** Equilibrio entre mantener los pies en la tierra frente a los hechos actuales y proyectar metas ambiciosas a largo plazo.
+## Lección ampliada
+Las siete reglas articulan un equilibrio entre fortaleza interna y apertura hacia el entorno. La autosuficiencia y el saber estar en calma a solas evitan posturas demandantes y favorecen vínculos más sanos y equilibrados. A su vez, dar con generosidad refuerza la reciprocidad natural sin convertir el gesto en una transacción forzada.
+
+En el plano del ritmo y la estrategia, avanzar despacio y con los pies en la tierra protege frente a la impaciencia y los proyectos frágiles. Tomar distancia de las opiniones ajenas no implica indiferencia total, sino criterio propio para sostener el rumbo cuando surgen tensiones o juicios.
